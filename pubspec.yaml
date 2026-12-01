@@ -1,0 +1,30 @@
+name: pothole_alert
+description: แอปแจ้งเตือนหลุมบนถนนด้วย AI บน Google Maps
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_maps_flutter: ^2.10.0
+  camera: ^0.11.0
+  tflite_flutter: ^0.11.0
+  geolocator: ^13.0.0
+  permission_handler: ^11.3.1
+  flutter_tts: ^4.2.0
+  vibration: ^2.0.1
+  shared_preferences: ^2.3.0
+  wakelock_plus: ^1.2.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/
